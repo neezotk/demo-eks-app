@@ -4,7 +4,7 @@ on:
     branches: [ main ]
 
 env:
-  AWS_REGION: eu-west-3
+  AWS_REGION: us-east-1
   ECR_REPO: ${{ secrets.ECR_REPO }} # ex: 123456789012.dkr.ecr.eu-west-3.amazonaws.com/demo-eks-app
   CLUSTER_NAME: demo-eks
 
